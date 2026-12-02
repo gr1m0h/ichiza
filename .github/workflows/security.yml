@@ -6,29 +6,35 @@ permissions:
   contents: read
 
 jobs:
-  govulncheck:
-    uses: gr1m0h/.github/.github/workflows/govulncheck.yml@bfc0348f95a376b47e216b5136240e24d97dda8a
+  npm-audit:
+    uses: gr1m0h/.github/.github/workflows/npm-audit.yml@8a5ae69ba5862e3bcbfbe2ab0c5dacc2350ce8a9
+    # Node toolchains (e.g. Docusaurus) pull deep build-time dependency
+    # trees where high-severity advisories with no upstream fix are common
+    # and not reachable in the shipped output. Gate on `critical` so the
+    # security check stays actionable instead of perpetually red.
+    with:
+      audit-level: critical
   osv-scan:
-    uses: gr1m0h/.github/.github/workflows/osv-scanner.yml@bfc0348f95a376b47e216b5136240e24d97dda8a
+    uses: gr1m0h/.github/.github/workflows/osv-scanner.yml@8a5ae69ba5862e3bcbfbe2ab0c5dacc2350ce8a9
     permissions:
       contents: read
       security-events: write
   gitleaks:
-    uses: gr1m0h/.github/.github/workflows/gitleaks.yml@bfc0348f95a376b47e216b5136240e24d97dda8a
+    uses: gr1m0h/.github/.github/workflows/gitleaks.yml@8a5ae69ba5862e3bcbfbe2ab0c5dacc2350ce8a9
     permissions:
       contents: read
       pull-requests: read
   dependency-review:
     if: github.event_name == 'pull_request' && github.event.repository.private == false
-    uses: gr1m0h/.github/.github/workflows/dependency-review.yml@bfc0348f95a376b47e216b5136240e24d97dda8a
+    uses: gr1m0h/.github/.github/workflows/dependency-review.yml@8a5ae69ba5862e3bcbfbe2ab0c5dacc2350ce8a9
     permissions:
       contents: read
       pull-requests: read
   codeql:
-    uses: gr1m0h/.github/.github/workflows/codeql-go.yml@bfc0348f95a376b47e216b5136240e24d97dda8a
+    uses: gr1m0h/.github/.github/workflows/codeql-typescript.yml@8a5ae69ba5862e3bcbfbe2ab0c5dacc2350ce8a9
     permissions:
       contents: read
       security-events: write
       actions: read
   actionlint:
-    uses: gr1m0h/.github/.github/workflows/actions-pin-lint.yml@bfc0348f95a376b47e216b5136240e24d97dda8a
+    uses: gr1m0h/.github/.github/workflows/actions-pin-lint.yml@8a5ae69ba5862e3bcbfbe2ab0c5dacc2350ce8a9
