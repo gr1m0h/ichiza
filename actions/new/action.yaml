@@ -19,7 +19,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: gr1m0h/ichiza/actions/setup@v0
+    - uses: $/actions/setup
       with:
         version: ${{ inputs.version }}
     # Pass inputs via env instead of expanding them into the shell (script injection guard)
@@ -48,7 +48,7 @@ runs:
         GH_TOKEN: ${{ env.GH_TOKEN }}
     - name: Initialize shared metrics after creating the Dashboard Issue
       if: inputs.create-dashboard == 'true'
-      uses: gr1m0h/ichiza/actions/metrics@v0
+      uses: $/actions/metrics
     # connpass has no write API: emit a paste-ready page draft instead
     # (copy the previous event on connpass → paste this → publish)
     - run: |
