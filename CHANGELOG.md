@@ -1,5 +1,30 @@
 # Changelog
 
+## [v0.5.5](https://github.com/gr1m0h/ichiza/compare/v0.5.4...v0.5.5) - 2026-12-03
+
+- Update dependency wrangler to v4.165.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/72
+- Update vitest monorepo to v5.1.1 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/73
+- Update dependency wrangler to v4.166.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/75
+- Update dependency hono to v4.13.20 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/76
+- Update dependency hono to v4.13.21 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/77
+- Update dependency wrangler to v4.167.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/78
+- Update dependency hono to v4.13.22 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/80
+- Update dependency wrangler to v4.168.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/79
+- Update vitest monorepo to v5.1.2 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/81
+- Update dependency hono to v4.13.23 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/82
+- Update dependency wrangler to v4.169.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/83
+- Update dependency sharp to v0.35.6 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/84
+- fix: update vulnerable web dependencies by @gr1m0h in https://github.com/gr1m0h/ichiza/pull/90
+- chore(renovate): adopt the shared OSS preset by @gr1m0h in https://github.com/gr1m0h/ichiza/pull/88
+- Pin dependencies by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/91
+- chore: sync shared OSS settings by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/ichiza/pull/92
+- chore: sync shared OSS settings by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/ichiza/pull/94
+- Update dependency wrangler to v4.169.1 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/89
+- Update gr1m0h/.github action to v1.1.14 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/93
+- Update dependency node to v24.23.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/87
+- chore: sync shared OSS settings by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/ichiza/pull/95
+- fix: resolve composite actions from the same release by @gr1m0h in https://github.com/gr1m0h/ichiza/pull/96
+
 ## [v0.5.4](https://github.com/gr1m0h/ichiza/compare/v0.5.3...v0.5.4) - 2026-11-17
 
 - Update dependency wrangler to v4.161.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/63
