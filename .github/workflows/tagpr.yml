@@ -17,17 +17,9 @@ permissions:
 
 jobs:
   tagpr:
-    runs-on: ubuntu-latest
+    uses: gr1m0h/.github/.github/workflows/tagpr.yml@551392ccb85f6511787ef6f7083940313568a857 # v1.1.14
+    with:
+      collect-ci-metrics: true
     permissions:
       contents: write
-      issues: read
       pull-requests: write
-    steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
-      - uses: actions/checkout@v7.0.1
-        with:
-          fetch-depth: 0
-          persist-credentials: false
-      - uses: Songmu/tagpr@v1.22.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
