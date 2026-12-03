@@ -10,7 +10,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: gr1m0h/ichiza/actions/setup@v0
+    - uses: $/actions/setup
       with:
         version: ${{ inputs.version }}
     # Pass inputs via env instead of expanding them into the shell (script injection guard)

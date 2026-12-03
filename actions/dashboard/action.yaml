@@ -10,7 +10,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: gr1m0h/ichiza/actions/setup@v0
+    - uses: $/actions/setup
       with:
         version: ${{ inputs.version }}
     - run: ichiza dashboard reconcile --issue "$INPUT_ISSUE_NUMBER"
@@ -19,4 +19,4 @@ runs:
         INPUT_ISSUE_NUMBER: ${{ inputs.issue-number }}
         GH_TOKEN: ${{ env.GH_TOKEN }}
     - name: Refresh shared metrics after reconciliation
-      uses: gr1m0h/ichiza/actions/metrics@v0
+      uses: $/actions/metrics
