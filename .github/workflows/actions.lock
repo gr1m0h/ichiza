@@ -8,6 +8,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'actions/setup-node@v7.2.0'
         - 'cicd-sensor/cicd-sensor-action@v0.0.41'
+    '.github/workflows/scorecard.yml': []
     '.github/workflows/security.yml': []
     '.github/workflows/tagpr.yml': []
 dependencies:
