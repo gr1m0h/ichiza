@@ -1,5 +1,17 @@
 # Changelog
 
+## [v0.5.6](https://github.com/gr1m0h/ichiza/compare/v0.5.5...v0.5.6) - 2026-12-05
+
+- chore: sync shared OSS settings by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/ichiza/pull/98
+- Update actions/setup-node action to v7.2.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/86
+- Update gr1m0h/.github action to v1.1.17 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/97
+- ci: use the release App for Tagpr by @gr1m0h in https://github.com/gr1m0h/ichiza/pull/101
+- Update dependency wrangler to v4.170.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/102
+- chore: sync shared OSS settings by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/ichiza/pull/103
+- Update gr1m0h/.github action to v1.1.22 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/100
+- ci: disable checkout credential persistence by @gr1m0h in https://github.com/gr1m0h/ichiza/pull/104
+- ci: require approval before publishing releases by @gr1m0h in https://github.com/gr1m0h/ichiza/pull/105
+
 ## [v0.5.5](https://github.com/gr1m0h/ichiza/compare/v0.5.4...v0.5.5) - 2026-12-03
 
 - Update dependency wrangler to v4.165.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/72
