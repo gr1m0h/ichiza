@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.5.7](https://github.com/gr1m0h/ichiza/compare/v0.5.6...v0.5.7) - 2026-12-10
+
+- Update dependency wrangler to v4.171.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/106
+- Update dependency node to v24.24.0 by @renovate[bot] in https://github.com/gr1m0h/ichiza/pull/109
+
 ## [v0.5.6](https://github.com/gr1m0h/ichiza/compare/v0.5.5...v0.5.6) - 2026-12-05
 
 - chore: sync shared OSS settings by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/ichiza/pull/98
